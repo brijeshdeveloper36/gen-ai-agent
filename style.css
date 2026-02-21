@@ -1,0 +1,25 @@
+.stApp{
+background:linear-gradient(135deg,#e1f5fe,#b3e5fc);
+animation:oceanWave 20s infinite;
+}
+
+@keyframes oceanWave{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.glass-card{
+background:rgba(255,255,255,0.85);
+backdrop-filter:blur(12px);
+border-radius:16px;
+padding:16px;
+box-shadow:0 8px 30px rgba(0,0,0,0.08);
+}
+
+[data-testid="stMetric"]{
+background:rgba(255,255,255,0.85);
+backdrop-filter:blur(12px);
+border-radius:14px;
+padding:10px;
+}

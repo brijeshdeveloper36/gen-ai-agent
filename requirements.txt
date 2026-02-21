@@ -1,0 +1,122 @@
+streamlit==1.36.0
+google-generativeai==0.7.2
+pypdf==4.2.0
+pandas==2.2.2
+
+
+Step 1
+
+Open:
+
+👉 https://aistudio.google.com/app/apikey
+
+Step 2
+
+Login with Google account
+
+Step 3
+
+Click Create API Key
+
+Step 4
+
+Copy key
+
+Looks like:
+AIzaSyxxxxx
+
+
+Add to Streamlit secrets
+
+Create folder:
+
+.streamlit/secrets.toml
+
+GEMINI_API_KEY="AIzaSyBxKl6VZw0RmMlDCKFb-jJ0wHr4MGLegDA"
+EMAIL="brijeshdeveloper36@gmail.com"
+EMAIL_APP_PASSWORD="mnqq aoof dlcr lpdo"
+
+
+Email Setup (Gmail App Password)
+
+⚠️ Normal Gmail password WILL FAIL.
+
+Step 1
+
+Open:
+
+👉 https://myaccount.google.com/security
+
+Step 2
+
+Enable:
+
+✔ 2-Step Verification
+
+Step 3
+
+Search → App Passwords
+
+Step 4
+
+Generate → Mail → Other
+
+Copy password:
+
+abcd efgh ijkl mnop
+
+Use that in sidebar.
+
+🧱 4️⃣ Step-by-Step Project Setup
+
+Step 1 — Create folder
+career_ai_streamlit
+cd career_ai_streamlit
+
+Step 2 — Create virtual env
+
+Windows:
+
+python -m venv venv
+venv\Scripts\activate
+
+
+
+Copy:
+
+✅ app.py
+✅ agents.py
+✅ utils.py
+✅ style.css
+✅ requirements.txt
+
+Step 5 — Create secrets
+.streamlit/secrets.toml
+
+Add Gemini key.
+
+Run Project
+streamlit run app.py
+
+Browser opens automatically.
+
+🧠 6️⃣ How Agent Workflow Runs
+
+When you click Run Agent Dispatch:
+
+1️⃣ Resume parsed
+2️⃣ Role extracted
+3️⃣ Mock jobs created
+4️⃣ Loop begins
+
+For each job:
+
+✔ Gemini cover letter
+✔ Attach PDF
+✔ Send email
+✔ Log tracker
+✔ Wait (rate limit)
+
+Then:
+
+✔ Interview questions generated
